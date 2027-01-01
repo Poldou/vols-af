@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 09:43 UTC",
+ "updated": "2027-01-01 15:06 UTC",
  "days": [
   "2026-10-15",
   "2026-10-16",
@@ -12,20 +12,22 @@
   "2026-11-01",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-30",
+  "2026-12-31"
  ],
- "offset_min": 28,
- "calib_routes": 431,
+ "offset_min": 27,
+ "calib_routes": 444,
  "model": {
   "min_fixe": 44,
   "min_par_1000km": 72
  },
  "estimees": {
-  "opensky": 171,
-  "modele": 420
+  "opensky": 191,
+  "modele": 400
  },
- "indicatifs_reels_officiels": 388,
- "routes": 31639,
- "airlines": 871,
- "airports": 2618
+ "indicatifs_reels_officiels": 401,
+ "routes": 33859,
+ "airlines": 901,
+ "airports": 2863
 }
