@@ -251,13 +251,13 @@
   "KLBB",
   "NZNS"
  ],
- "cursor": 125,
+ "cursor": 132,
  "built": "2027-01-01",
  "last_run": {
-  "utc": "2027-01-01 15:06",
-  "airports": 125,
-  "credits_spent": 3750,
-  "credits_left": "250",
+  "utc": "2027-01-01 23:46",
+  "airports": 7,
+  "credits_spent": 210,
+  "credits_left": "40",
   "message": "ok",
   "retry_after_s": null
  }

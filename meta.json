@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 15:06 UTC",
+ "updated": "2027-01-01 23:46 UTC",
  "days": [
   "2026-10-15",
   "2026-10-16",
@@ -27,7 +27,7 @@
   "modele": 400
  },
  "indicatifs_reels_officiels": 401,
- "routes": 33859,
+ "routes": 33995,
  "airlines": 901,
- "airports": 2863
+ "airports": 2881
 }
